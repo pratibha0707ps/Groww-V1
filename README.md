@@ -2,7 +2,7 @@
 
 A small FAQ assistant that answers **factual** questions about four HDFC Mutual Fund schemes — expense ratio, exit load, minimum SIP, ELSS lock-in, riskometer, benchmark, fund managers and how to download statements — using **only a fixed list of public pages**. Every answer is **≤ 3 sentences**, cites **one source link** and shows **"Last updated from sources"**. It **never gives investment advice**.
 
-**Live demo:** _add your Vercel URL here after deploying_ · **Product context:** Groww · **AMC:** HDFC Mutual Fund
+**Live demo:** https://groww-v1.vercel.app · **Product context:** Groww · **AMC:** HDFC Mutual Fund
 
 ![Welcome screen](docs/screenshots/welcome-desktop.png)
 
