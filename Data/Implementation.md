@@ -149,8 +149,8 @@ python scripts/chunk.py
 3. Tests (skipped automatically if the model folder is missing): vector length 384; norm ≈ 1; similar sentences score higher than unrelated ones ("exit load of HDFC Mid Cap" vs "mid cap exit charge" vs "ELSS lock in").
 
 ### Done when
-- [ ] Embedding works with internet turned off once the model folder exists. *(run `scripts/download_model.py` locally — it ends with a self-check)*
-- [ ] `storage/models/all-MiniLM-L6-v2/model.onnx` is ≤ 30 MB. *(checked by the download script and a test)*
+- [x] Embedding works with internet turned off once the model folder exists (self-check: 384-dim vector).
+- [x] `storage/models/all-MiniLM-L6-v2/model.onnx` is ≤ 30 MB (23.0 MB, Xenova quantized build).
 - [x] `pip list` for the runtime requirements shows no `torch` and no `sentence-transformers` (also a test).
 - [x] Embedding tests pass (9 run anywhere with a fake model; 3 more run automatically once the real model is downloaded).
 
@@ -182,8 +182,8 @@ python scripts/build_index.py --skip-load
 ```
 
 ### Done when
-- [ ] `storage/chroma/` exists and `count()` equals the number of lines in `chunks.jsonl`. *(run `scripts/build_index.py` after downloading the model; it prints the count)*
-- [ ] Querying "HDFC ELSS lock in" returns an ELSS lock-in chunk first. *(printed by the build's sanity check)*
+- [x] `storage/chroma/` exists and `count()` equals the number of lines in `chunks.jsonl` (185 = 185; index 1.8 MB).
+- [x] Querying "HDFC ELSS lock in" returns an ELSS lock-in chunk first (`O7-f-lock_in`, score 0.695).
 - [x] Store tests pass (10 Phase 4 tests, incl. a full 185-chunk build with a stand-in embedder and the read-only `/tmp` copy).
 
 **Notes**
@@ -223,7 +223,7 @@ python scripts/build_index.py --skip-load
 
 ### Done when
 - [x] Scheme resolver: 100% on the alias/typo test list (15 cases), and no false match for "hdfc fund", "equity fund", "multicap fund" or unrelated text.
-- [x] Expected chunk is in the top 3 for ≥ 90% of retrieval cases — **32/32 (100%)** with the stand-in embedder; the same 32 cases re-run automatically against the real all-MiniLM index once it's built.
+- [x] Expected chunk is in the top 3 for ≥ 90% of retrieval cases — **32/32 (100%) with the real all-MiniLM-L6-v2 index** (and 32/32 with the stand-in). Relevant questions score 0.415–0.931; off-topic questions ("weather in Mumbai", "tell me a joke") score ≤ 0.19 → `not_found`, so `MIN_SCORE = 0.35` separates them cleanly.
 - [x] "What's the exit load?" (no scheme) → `clarify`.
 - [x] Retrieval tests pass (55 Phase 5 tests).
 

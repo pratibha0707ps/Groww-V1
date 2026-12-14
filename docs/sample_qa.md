@@ -1,6 +1,6 @@
 # Sample Q&A
 
-Generated 2026-12-14 by `scripts/make_sample_qa.py`. Stand-in mode: snapshot corpus with a word-matching embedder, answers quoted from the source (no Groq). Regenerate after building the real index: `python scripts/make_sample_qa.py`.
+Generated 2026-12-14 by `scripts/make_sample_qa.py`. Real index (all-MiniLM-L6-v2 + ChromaDB); answers quoted from the source (no Groq key / --no-llm).
 
 | # | Checks | Type |
 |---|--------|------|
@@ -28,9 +28,9 @@ Last updated from sources: 2026-12-14
 
 **answer** (extractive)
 
-> Exit load of HDFC Mid Cap Fund: In respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched-out within 1 year from the date of allotment. No exit load applies after one year. Switches between plans or options within the scheme carry no exit load.
+> Exit load of HDFC Mid Cap Fund: In respect of each purchase/switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/switched-out within 1 year from the date of allotment. No Exit Load is payable if Units are redeemed/switched-out after 1 year from the date of allotment. No Entry/Exit Load shall be levied on bonus units and units allotted on dividend reinvestment.
 
-Source: [Fund Facts - HDFC Mid Cap Fund (July 2026)](https://files.hdfcfund.com/s3fs-public/Others/2026-07/Fund%20Facts%20-%20HDFC%20Mid-Cap%20Fund_July%2026.pdf)  
+Source: [HDFC Mid Cap Fund - Direct Plan (HDFC Mutual Fund)](https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct)  
 Last updated from sources: 2026-12-14
 
 ### 3. Minimum SIP for HDFC ELSS Tax Saver?

@@ -1,0 +1,30 @@
+{
+  "built_at": "2026-12-14T12:02:36+00:00",
+  "collection": "hdfc_mf_faq",
+  "chunks": 185,
+  "embedding_model": "all-MiniLM-L6-v2 (quantized ONNX)",
+  "sources": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "O1",
+    "O10",
+    "O11",
+    "O12",
+    "O13",
+    "O14",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6",
+    "O7",
+    "O8",
+    "O9"
+  ],
+  "data_loaded_at": [
+    "2026-12-14"
+  ]
+}
