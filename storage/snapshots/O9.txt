@@ -1,0 +1,10 @@
+# source_id: O9
+# url: https://www.hdfcfund.com/statutory-disclosure/total-expense-ratio-of-mutual-fund-schemes/reports
+# captured_at: 2026-12-14
+# captured_via: Chrome page text (the page itself is a list of downloadable monthly reports).
+Title: Total Expense Ratio (TER) of Schemes | HDFC Mutual Fund
+
+Where to find the latest Total Expense Ratio (TER)
+HDFC Mutual Fund publishes the Total Expense Ratio of its mutual fund schemes under Statutory Disclosures > Total Expense Ratio on hdfcfund.com, as a downloadable TER report for each month, along with TER change notices.
+The latest report listed on 14 December 2026 is the "TER Report for December, 2026".
+The TER shown on each scheme page includes additional expenses and GST on management fees, if any. TER can change during the month, so the monthly TER report is the place to check the current figure for each plan.

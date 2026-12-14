@@ -1,0 +1,22 @@
+# source_id: O7
+# url: https://files.hdfcfund.com/s3fs-public/Others/2026-05/Fund%20Facts%20-%20HDFC%20TaxSaver%20Fund_April%2026.pdf
+# captured_at: 2026-12-14
+# captured_via: Fund Facts section of the PDF, extracted with a web-fetch tool (short quotes + close paraphrase). Returns, NAV, portfolio and performance data excluded.
+Title: Fund Facts - HDFC ELSS Tax Saver (April 2026)
+
+About
+HDFC ELSS Tax Saver (An open ended equity linked savings scheme with a statutory lock in of 3 years and tax benefit).
+
+Fund Facts
+Category of Scheme: Equity Linked Savings Scheme
+Fund Manager: Mr. Amar Kalkundrikar (w.e.f. December 08, 2025)
+Dedicated fund manager for overseas investments: Mr. Dhruv Muchhal (since June 22, 2023)
+Inception Date: March 31, 1996
+Benchmark: NIFTY 500 Index (Total Returns Index)
+Plans / Options: Regular Plan and Direct Plan. Under each: Growth and Income Distribution cum Capital Withdrawal (IDCW) options.
+
+Lock-in
+Statutory lock in of 3 years and tax benefit.
+
+Exit Load
+No exit load is levied for switching between plans / options within the scheme. Bonus units, units allotted on IDCW reinvestment and units from the TIP facility are exempt. Systematic transactions such as SIP and STP are charged the exit load prevailing on the date of registration.

@@ -1,0 +1,20 @@
+# source_id: O5
+# url: https://files.hdfcfund.com/s3fs-public/Others/2026-07/Fund%20Facts%20-%20HDFC%20Large%20Cap%20Fund_July%2026.pdf
+# captured_at: 2026-12-14
+# captured_via: Fund Facts section of the PDF, extracted with a web-fetch tool (short quotes + close paraphrase). Returns, NAV, portfolio and performance data excluded.
+Title: Fund Facts - HDFC Large Cap Fund (July 2026)
+
+About
+HDFC Large Cap Fund (An open ended equity scheme predominantly investing in large cap stocks).
+
+Fund Facts
+Category of Scheme: Large Cap Fund
+Fund Manager: Mr. Rahul Baijal (since July 29, 2022)
+Dedicated fund manager for overseas investments: Mr. Dhruv Muchhal (since June 22, 2023)
+Inception Date: October 11, 1996
+Benchmark: NIFTY 100 Total Returns Index (TRI)
+Plans / Options: Regular Plan, Direct Plan. Under each plan: Growth and Income Distribution cum Capital Withdrawal (IDCW) Option.
+
+Exit Load
+An Exit Load of 1.00% is payable if Units are redeemed / switched-out within 1 year from the date of allotment. No Exit Load is payable after 1 year from the date of allotment.
+No exit load is levied for switching between Plans / Options within the Scheme, or on bonus units and units allotted on IDCW reinvestment.

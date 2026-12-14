@@ -1,0 +1,36 @@
+{
+  "source_id": "G4",
+  "captured_at": "2026-12-14",
+  "captured_via": "Chrome (page __NEXT_DATA__ JSON, fact fields only; performance data excluded)",
+  "url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
+  "data": {
+    "scheme_name": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
+    "fund_house": "HDFC Mutual Fund",
+    "sub_category": "ELSS",
+    "launch_date": "01-Jan-2013",
+    "benchmark_name": "NIFTY 500 Total Return Index",
+    "expense_ratio": "1.18",
+    "exit_load": "Nil",
+    "min_sip_investment": 500,
+    "min_investment_amount": 500,
+    "mini_additional_investment": 500,
+    "lock_in": {
+      "years": 3,
+      "months": 0,
+      "days": 0
+    },
+    "stamp_duty": "0.005% (from July 1st, 2020)",
+    "description": "The scheme seeks to generate capital appreciation / income from a portfolio, comprising predominantly of equity & equity related instruments.",
+    "fund_manager_details": [
+      {
+        "person_name": "Amar Kalkundrikar",
+        "date_from": "2025-12-07"
+      },
+      {
+        "person_name": "Gopal Agrawal",
+        "date_from": "2026-08-31"
+      }
+    ],
+    "current_risk": "Very High"
+  }
+}

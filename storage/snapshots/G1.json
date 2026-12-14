@@ -1,0 +1,22 @@
+{
+  "source_id": "G1",
+  "captured_at": "2026-12-14",
+  "captured_via": "Chrome (page __NEXT_DATA__ JSON, fact fields only; performance data excluded)",
+  "url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
+  "amc_key_information": {
+    "fund_house": "HDFC Mutual Fund",
+    "asset_management_company": "HDFC Mutual Fund",
+    "amc_incorporation_date": "1999-12-10",
+    "sponsor_name": [
+      "HDFC Ltd.",
+      "Abrdn Investment Management Limited (AIML) erstwhile (Standard Life Investments)"
+    ],
+    "trustee_organisation": "HDFC Trustee Company Ltd",
+    "md": "Mr. Navneet Munot",
+    "ceo": "Navneet Munot (Chief Executive Officer)",
+    "cio": "Head – Equities: Chirag Setalvad, Head – Fixed Income: Shobhit Mehrotra",
+    "compliance_officer": "Ms. Supriya Sapre",
+    "investor_service_officer": "Mr. Sameer Sakseria",
+    "address": "HDFC House, 2nd Floor, H. T. Parekh Marg, 165-166, Backbay Reclamation, Churchgate, Mumbai 400020"
+  }
+}

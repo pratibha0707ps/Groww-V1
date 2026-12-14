@@ -1,0 +1,105 @@
+AI System Design, LLMs & Prompt Engineering
+
+Due by :
+Dec 6, 11:59:00 PM (Asia/Calcutta)
+LinkedIn post due by 6 Dec | 11:59 PM
+Milestone brief Build a small FAQ assistant that answers facts about mutual fund schemes—e.g., expense ratio, exit load, minimum SIP, lock-in (ELSS), riskometer, benchmark, and how to download statements—using only official public pages. Every answer must include one source link. No advice.
+Pick ONE product from the following list:
+
+INDMoney
+Groww
+PowerUp Money
+Wealth Monitor
+Kuvera.
+All Milestones will use the same product you choose here.
+
+Mutual Fund FAQs (Facts-Only Q&A)
+
+Milestone brief
+
+Build a small FAQ assistant that answers facts about mutual fund schemes—e.g., expense ratio, exit load, minimum SIP, lock-in (ELSS), riskometer, benchmark, and how to download statements—using only official public pages. Every answer must include one source link. No advice.
+
+Who this helps
+
+Retail users comparing schemes; support/content teams answering repetitive MF questions.
+
+What you must build
+
+Scope your corpus: Pick one AMC and 3–5 schemes under it (e.g., one large-cap, one flexi-cap, one ELSS).
+
+Collect 15–25 public pages from AMC/SEBI/AMFI (factsheets, KIM/SID, scheme FAQs, fee/charges pages, riskometer/benchmark notes, statement/tax-doc guides).
+
+FAQ assistant (working prototype):
+
+Answers factual queries only (e.g., “Expense ratio of ?”, “ELSS lock-in?”, “Minimum SIP?”, “Exit load?”, “Riskometer/benchmark?”, “How to download capital-gains statement?”).
+
+Shows one clear citation link in every answer.
+
+Refuses opinionated/portfolio questions (e.g., “Should I buy/sell?”) with a polite, facts-only message and a relevant educational link.
+
+Tiny UI: welcome line + 3 example questions and a note: “Facts-only. No investment advice.”
+
+Key constraints
+
+Public sources only. No screenshots of the app back-end; no third-party blogs as sources.
+
+No PII. Do not accept/store PAN, Aadhaar, account numbers, OTPs, emails, or phone numbers.
+
+No performance claims. Don’t compute/compare returns; link to the official factsheet if asked.
+
+Clarity & transparency. Keep answers ≤3 sentences; add “Last updated from sources: ”.
+
+What to submit (deliverables)
+
+Working prototype link (app/notebook) or a ≤3-min demo video if hosting isn’t possible.
+
+Source list (CSV/MD) of the 15–25 URLs you used.
+
+README with setup steps, scope (AMC + schemes), and known limits.
+
+Sample Q&A file (5–10 queries with the assistant’s answers + links).
+
+Disclaimer snippet used in your UI (facts-only, no advice).
+
+Skills being tested
+
+W1 — Thinking Like a Model: identify the exact fact asked; decide answer vs. refuse.
+
+W2 — LLMs & Prompting: instruction style, concise phrasing, polite safe-refusals, citation wording.
+
+W3 — RAGs (only): small-corpus retrieval with accurate citations from AMC/SEBI/AMFI pages.
+
+Appendix
+Abbreviation	Full Form	Description / Context
+AMC	Asset Management Company	A financial institution that manages mutual fund schemes and makes investment decisions on behalf of investors.
+MF	Mutual Fund	A pool of money collected from investors to invest in securities like stocks, bonds, and other assets.
+ELSS	Equity Linked Savings Scheme	A type of mutual fund offering tax benefits under Section 80C of the Income Tax Act, with a mandatory 3-year lock-in period.
+SIP	Systematic Investment Plan	An investment method where an investor invests a fixed amount in a mutual fund scheme at regular intervals.
+SEBI	Securities and Exchange Board of India	The regulatory authority that oversees securities markets and mutual funds in India.
+AMFI	Association of Mutual Funds in India	The industry standards body for mutual funds in India; provides investor education and scheme data.
+FAQ	Frequently Asked Questions	A collection of commonly asked questions with factual, concise answers.
+Q&A	Question and Answer	The format in which the assistant provides factual responses to user queries.
+KIM	Key Information Memorandum	A summary document containing essential details about a mutual fund scheme, such as objectives, risks, and charges.
+SID	Scheme Information Document	A detailed document that provides comprehensive information about a specific mutual fund scheme.
+RAG	Retrieval-Augmented Generation	A technique that combines information retrieval and generative AI to provide grounded, citation-based responses.
+PII	Personally Identifiable Information	Data that can identify an individual (e.g., PAN, Aadhaar, phone number, or email).
+PAN	Permanent Account Number	A unique 10-character alphanumeric identifier issued by the Indian Income Tax Department.
+OTP	One-Time Password	A short-lived numeric code used for user authentication.
+UI	User Interface	The visual part of an application that users interact with.
+CSV	Comma-Separated Values	A simple text file format used for storing tabular data, such as a list of URLs.
+MD	Markdown	A lightweight markup language used for formatting text documents, like README files.
+LLM	Large Language Model	An AI model trained on large text corpora capable of understanding and generating human-like language.
+W1 / W2 / W3	Week 1 / Week 2 / Week 3	Represents the weeks in which different learning skills (Thinking like a model, Prompting, RAGs) are being tested.
+✓
+Submit your project
+Completed
+Share GitHub Link*
+Add source list, sample Q&A and disclaimer in your README.md
+
+Share a working prototype link*
+Can be a hosting link of notebook or app
+
+Share google drive link of demo video (<=3 mins)
+Share only if working prototype link is not available and make sure to give view access to everyone
+
+Edit

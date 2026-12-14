@@ -1,0 +1,43 @@
+# Phase 5 retrieval test set.
+# A case passes when a chunk with the expected scheme + topic is in the top 3.
+# Spelling, case and old-name variants are included on purpose.
+
+- {q: "What is the expense ratio of HDFC Large Cap Fund?", scheme: hdfc_large_cap, topic: expense_ratio}
+- {q: "TER of hdfc equity fund", scheme: hdfc_flexi_cap, topic: expense_ratio}
+- {q: "expense ratio of hdfc flexy cap", scheme: hdfc_flexi_cap, topic: expense_ratio}
+- {q: "HDFC ELSS expense ratio", scheme: hdfc_elss, topic: expense_ratio}
+- {q: "whats the TER for HDFC MIDCAP", scheme: hdfc_mid_cap, topic: expense_ratio}
+
+- {q: "exit load hdfc midcap", scheme: hdfc_mid_cap, topic: exit_load}
+- {q: "HDFC MID CAP exit load", scheme: hdfc_mid_cap, topic: exit_load}
+- {q: "exit lod of hdfc mid cap opportunities", scheme: hdfc_mid_cap, topic: exit_load}
+- {q: "Is there an exit load on HDFC Large Cap?", scheme: hdfc_large_cap, topic: exit_load}
+- {q: "exit load for hdfc tax saver", scheme: hdfc_elss, topic: exit_load}
+- {q: "flexicap exit load", scheme: hdfc_flexi_cap, topic: exit_load}
+
+- {q: "Minimum SIP for HDFC ELSS Tax Saver?", scheme: hdfc_elss, topic: min_investment}
+- {q: "min sip hdfc large cap", scheme: hdfc_large_cap, topic: min_investment}
+- {q: "How much do I need to start SIP in hdfc flexi cap", scheme: hdfc_flexi_cap, topic: min_investment}
+- {q: "minimum investment HDFC Mid-Cap", scheme: hdfc_mid_cap, topic: min_investment}
+
+- {q: "ELSS lock-in?", scheme: hdfc_elss, topic: lock_in}
+- {q: "what is the lock in period", scheme: hdfc_elss, topic: lock_in}
+- {q: "HDFC Taxsavr lock in", scheme: hdfc_elss, topic: lock_in}
+
+- {q: "Riskometer of HDFC Large Cap Fund", scheme: hdfc_large_cap, topic: riskometer}
+- {q: "how risky is hdfc mid cap", scheme: hdfc_mid_cap, topic: riskometer}
+- {q: "risk level of hdfc flexi cap", scheme: hdfc_flexi_cap, topic: riskometer}
+
+- {q: "benchmark of hdfc top 100", scheme: hdfc_large_cap, topic: benchmark}
+- {q: "HDFC ELSS benchmark index", scheme: hdfc_elss, topic: benchmark}
+- {q: "Which index does hdfc midcap use as benchmark", scheme: hdfc_mid_cap, topic: benchmark}
+
+- {q: "who manages hdfc large cap", scheme: hdfc_large_cap, topic: fund_manager}
+- {q: "Who are the fund managers of HDFC Mid Cap Fund?", scheme: hdfc_mid_cap, topic: fund_manager}
+- {q: "fund manager of hdfc elss", scheme: hdfc_elss, topic: fund_manager}
+- {q: "who runs HDFC Flexi Cap", scheme: hdfc_flexi_cap, topic: fund_manager}
+
+- {q: "How do I download my capital-gains statement?", scheme: all, topic: statements}
+- {q: "how to get account statement from hdfc mutual fund", scheme: all, topic: statements}
+- {q: "what is CAS", scheme: all, topic: statements}
+- {q: "How is the riskometer calculated?", scheme: all, topic: riskometer}

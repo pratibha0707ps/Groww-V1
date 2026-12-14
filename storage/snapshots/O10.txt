@@ -1,0 +1,21 @@
+# source_id: O10
+# url: https://www.hdfcfund.com/account-statement
+# captured_at: 2026-12-14
+# captured_via: Chrome page text (page redirects to /services/consolidated-account-statement).
+Title: Download Account Statement | HDFC Mutual Fund
+
+Download Statement
+The Download Statement form on the HDFC Mutual Fund website asks for either a PAN or a Folio number, sends an OTP, lets you choose the Duration (for example the Current Financial Year) and then emails the statement (SEND EMAIL).
+
+What is an Account Statement (AS)?
+An Account Statement (AS) is a consolidated document that provides a detailed summary of all mutual fund transactions carried out by an investor. It includes information such as purchases, redemptions, switches, dividends, and the units allotted in the folio.
+
+When can I download the Account Statement?
+You can download the AS as soon as you begin investing with HDFC Mutual Fund. An Account Statement is generated each time a transaction is processed and units are allotted in the investor's folio.
+
+Is there a charge or fee for receiving the Account Statement?
+No. There is no charge or fee for receiving or downloading your Account Statement.
+
+What types of statements can be downloaded through the AS feature?
+PAN-based Account Statement: Consolidated view of all folios linked to the PAN.
+Folio-based Account Statement: Statement specific to a single folio.

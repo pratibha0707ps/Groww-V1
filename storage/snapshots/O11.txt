@@ -1,0 +1,36 @@
+# source_id: O11
+# url: https://www.hdfcfund.com/learners-corner/beginner/how-get-capital-gain-statement-mutual-fund-schemes-india
+# captured_at: 2026-12-14
+# captured_via: Chrome page text (page redirects to /learn/blog/...). Page last updated 3 Jul 2026. Newsletter/feedback widgets omitted.
+Title: How to Get a Capital Gain Statement for Mutual Fund schemes in India | HDFC Mutual Fund
+
+What is a Capital Gain Statement?
+A Capital Gain Statement is a consolidated report that outlines the gains or losses made from mutual fund scheme specific redemptions during a specific period. It is one of the key documents needed when filing income tax returns in India, and summarises all realized capital gains and losses during a financial year.
+It categorizes Short-Term Capital Gains (STCG: profits from selling mutual fund units within 12 months, for equity funds), Long-Term Capital Gains (LTCG: profits from selling after 12 months, for equity funds), applicable taxes, indexation benefits (for debt funds) and transaction details.
+
+How to Get Capital Gain Statement for Mutual Fund schemes
+1. From Registrar & Transfer Agents (RTAs): Visit CAMS (https://www.camsonline.com) or KFintech (https://www.kfintech.com). Use your PAN and email ID registered with your investments. Request a consolidated capital gains report (choose financial year, email delivery). When the email arrives, enter the password to view the capital gains statement.
+2. From Mutual Fund Distributor Platforms: Log in to the investment platform, navigate to the tax or reports section, and download the capital gain statement for the required financial year.
+3. From AMC (Asset Management Company) Websites: Visit the website of each fund house you've invested in and use the PAN/email to generate your capital gain statement. Some AMCs also allow consolidated download across their schemes.
+4. Via CAS (Consolidated Account Statement): CAS includes capital gains across all mutual fund scheme holdings linked to your PAN. Request via CAMS or NSDL and choose the "capital gains" format when generating CAS.
+
+Points to Remember
+Ensure your email and PAN are correctly registered with all AMCs. Capital gain statements are generally available after financial year-end (March). You can generate them for specific time frames (e.g., FY 2023-24). Statements are free of cost from most platforms and RTAs.
+
+Is there any charge to get the capital gain statement?
+No, most RTAs and platforms offer the capital gain statement free of cost.
+
+Can I get a consolidated statement for all my mutual fund schemes?
+Yes, platforms like CAMS and KFintech allow you to generate a consolidated capital gain statement for all investment in mutual fund schemes linked to your PAN.
+
+What period does the capital gain statement cover?
+You can generate it for any selected time frame, usually for a full financial year (April–March).
+
+Does the statement include unrealized gains?
+No, it only includes realized gains, i.e. gains from mutual fund units that have been redeemed during the selected period.
+
+Can I use CAS for tax filing purposes?
+Yes, CAS in capital gains format is accepted for tax filing.
+
+When should I download the capital gain statement?
+Ideally after the end of the financial year (post-March), so you can use it during the ITR filing period (typically April–July).

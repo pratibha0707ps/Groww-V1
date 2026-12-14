@@ -1,0 +1,162 @@
+# Corpus for the HDFC Mutual Fund FAQ assistant (PRD §5).
+# Only these exact URLs are loaded. Links inside the pages are never followed.
+#
+# kind:   groww_amc | groww_scheme | html | pdf   (decides which parser Phase 1 uses)
+# scheme: hdfc_large_cap | hdfc_flexi_cap | hdfc_elss | hdfc_mid_cap | all
+# official: true for AMC / AMFI / SEBI pages (preferred as citations)
+
+# ---------- Groww pages (working doc) ----------
+- id: G1
+  title: HDFC Mutual Fund - AMC overview (Groww)
+  url: https://groww.in/mutual-funds/amc/hdfc-mutual-funds
+  publisher: Groww
+  official: false
+  kind: groww_amc
+  scheme: all
+
+- id: G2
+  title: HDFC Large Cap Fund Direct Growth (Groww)
+  url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+  publisher: Groww
+  official: false
+  kind: groww_scheme
+  scheme: hdfc_large_cap
+
+- id: G3
+  title: HDFC Flexi Cap Fund Direct Plan Growth (Groww)
+  url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+  publisher: Groww
+  official: false
+  kind: groww_scheme
+  scheme: hdfc_flexi_cap
+
+- id: G4
+  title: HDFC ELSS Tax Saver Fund Direct Plan Growth (Groww)
+  url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+  publisher: Groww
+  official: false
+  kind: groww_scheme
+  scheme: hdfc_elss
+
+- id: G5
+  title: HDFC Mid Cap Fund Direct Growth (Groww)
+  url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+  publisher: Groww
+  official: false
+  kind: groww_scheme
+  scheme: hdfc_mid_cap
+
+# ---------- Official HDFC Mutual Fund scheme pages ----------
+- id: O1
+  title: HDFC Large Cap Fund - Direct Plan (HDFC Mutual Fund)
+  url: https://www.hdfcfund.com/product-solutions/overview/hdfc-large-cap-fund/direct
+  publisher: HDFC Mutual Fund
+  official: true
+  kind: html
+  scheme: hdfc_large_cap
+
+- id: O2
+  title: HDFC Flexi Cap Fund - Direct Plan (HDFC Mutual Fund)
+  url: https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct
+  publisher: HDFC Mutual Fund
+  official: true
+  kind: html
+  scheme: hdfc_flexi_cap
+
+- id: O3
+  title: HDFC ELSS Tax Saver - Direct Plan (HDFC Mutual Fund)
+  url: https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver/direct
+  publisher: HDFC Mutual Fund
+  official: true
+  kind: html
+  scheme: hdfc_elss
+
+- id: O4
+  title: HDFC Mid Cap Fund - Direct Plan (HDFC Mutual Fund)
+  url: https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct
+  publisher: HDFC Mutual Fund
+  official: true
+  kind: html
+  scheme: hdfc_mid_cap
+
+# ---------- Official factsheets (PDF) ----------
+- id: O5
+  title: Fund Facts - HDFC Large Cap Fund (July 2026)
+  url: https://files.hdfcfund.com/s3fs-public/Others/2026-07/Fund%20Facts%20-%20HDFC%20Large%20Cap%20Fund_July%2026.pdf
+  publisher: HDFC Mutual Fund
+  official: true
+  kind: pdf
+  scheme: hdfc_large_cap
+
+- id: O6
+  title: Fund Facts - HDFC Flexi Cap Fund (July 2026)
+  url: https://files.hdfcfund.com/s3fs-public/Others/2026-07/Fund%20Facts%20-%20HDFC%20Flexi%20Cap%20Fund_July%2026.pdf
+  publisher: HDFC Mutual Fund
+  official: true
+  kind: pdf
+  scheme: hdfc_flexi_cap
+
+- id: O7
+  title: Fund Facts - HDFC ELSS Tax Saver (April 2026)
+  url: https://files.hdfcfund.com/s3fs-public/Others/2026-05/Fund%20Facts%20-%20HDFC%20TaxSaver%20Fund_April%2026.pdf
+  publisher: HDFC Mutual Fund
+  official: true
+  kind: pdf
+  scheme: hdfc_elss
+
+- id: O8
+  title: Fund Facts - HDFC Mid Cap Fund (July 2026)
+  url: https://files.hdfcfund.com/s3fs-public/Others/2026-07/Fund%20Facts%20-%20HDFC%20Mid-Cap%20Fund_July%2026.pdf
+  publisher: HDFC Mutual Fund
+  official: true
+  kind: pdf
+  scheme: hdfc_mid_cap
+
+# ---------- Fees, statements, riskometer, education ----------
+- id: O9
+  title: Total Expense Ratio of Mutual Fund Schemes (HDFC Mutual Fund)
+  url: https://www.hdfcfund.com/statutory-disclosure/total-expense-ratio-of-mutual-fund-schemes/reports
+  publisher: HDFC Mutual Fund
+  official: true
+  kind: html
+  scheme: all
+
+- id: O10
+  title: Download Account Statement (HDFC Mutual Fund)
+  url: https://www.hdfcfund.com/account-statement
+  publisher: HDFC Mutual Fund
+  official: true
+  kind: html
+  scheme: all
+
+- id: O11
+  title: How to get a Capital Gain Statement (HDFC Mutual Fund)
+  url: https://www.hdfcfund.com/learners-corner/beginner/how-get-capital-gain-statement-mutual-fund-schemes-india
+  publisher: HDFC Mutual Fund
+  official: true
+  kind: html
+  scheme: all
+
+- id: O12
+  title: Consolidated Account Statement (CAS) FAQs (HDFC Mutual Fund)
+  url: https://www.hdfcfund.com/services/faqs/consolidated-account-statement
+  publisher: HDFC Mutual Fund
+  official: true
+  kind: html
+  scheme: all
+
+- id: O13
+  title: How is the Riskometer for a scheme derived? (AMFI - Mutual Funds Sahi Hai)
+  url: https://www.mutualfundssahihai.com/en/how-riskometer-scheme-derived
+  publisher: AMFI
+  official: true
+  kind: html
+  scheme: all
+
+- id: O14
+  title: SEBI Investor Website
+  url: https://investor.sebi.gov.in/about.html
+  publisher: SEBI
+  official: true
+  kind: html
+  scheme: all

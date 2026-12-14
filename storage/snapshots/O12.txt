@@ -1,0 +1,38 @@
+# source_id: O12
+# url: https://www.hdfcfund.com/services/faqs/consolidated-account-statement
+# captured_at: 2026-12-14
+# captured_via: Chrome page text. Replaces the old AMFI CAS page (that URL now returns "not available"). Outdated dispatch-timing answers (written in 2011) omitted on purpose.
+Title: Consolidated Account Statement (CAS) FAQs | HDFC Mutual Fund
+
+What is a Consolidated Account Statement (CAS)?
+Consolidated Account Statement is a single account statement that reflects all transactions of a unit holder in all folios across all schemes of all mutual funds.
+
+Is there a charge / fee for receiving the CAS?
+CAS is absolutely free of charge to a unit holder.
+
+What will be the basis for consolidation across other fund houses?
+Investors are identified across fund houses by their Permanent Account Number (PAN) for the purposes of a Consolidated Account Statement. The holding pattern in the folios determines CAS.
+
+What types of transactions / folios will be included in CAS?
+CAS includes only those folios in which financial transactions have taken place during the month. It includes all types of financial transactions like subscriptions including NFOs, redemptions, switches, systematic transactions like SIP, SWP, STP, and dividend payouts or reinvestments.
+
+Will I receive CAS for a non-financial transaction?
+CAS will not be sent for non-financial transactions like change of bank mandate, contact details or updation of nominee. A separate communication is sent for these transactions.
+
+I hold units in demat mode. Will I get a CAS?
+Transactions routed through the exchange mechanism and those submitted with a request to demat the units are not included in the CAS. A demat account statement issued by your depository participant should reflect such units.
+
+What other details will be included under a CAS?
+Apart from financial transactions, opening and closing unit balances in each folio, CAS also reflects the email id registered, nominee registration status, mode of holding and KYC status. For security, sensitive information like registered bank account details, nominee name, PAN and contact details is not included in CAS.
+
+What if there are no transactions in a folio for a long period?
+Unit holders whose folios do not have a financial transaction in a half-year period ending September or March are sent a CAS in the following month, detailing the holding at the end of that six month period.
+
+Will I get any individual statement from the AMC?
+In addition to CAS, you receive account statements electronically after each financial transaction, within 5 working days, in folios with a registered email ID. You can also request a statement whenever you wish.
+
+What if I find some of my folios missing in my CAS?
+Check whether the folio had a financial transaction, since CAS includes only folios with financial transactions. If it did, check whether the PAN of all unit holders has been updated in the folio; if not, get the PAN of all unit holders updated for future inclusion. If PAN is already updated, check with the respective mutual fund about the discrepancy.
+
+How do I discontinue / opt out of CAS?
+Currently this provision is not offered to investors.

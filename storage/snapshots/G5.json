@@ -1,0 +1,40 @@
+{
+  "source_id": "G5",
+  "captured_at": "2026-12-14",
+  "captured_via": "Chrome (page __NEXT_DATA__ JSON, fact fields only; performance data excluded)",
+  "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+  "data": {
+    "scheme_name": "HDFC Mid Cap Fund Direct Growth",
+    "fund_house": "HDFC Mutual Fund",
+    "sub_category": "Mid Cap",
+    "launch_date": "01-Jan-2013",
+    "benchmark_name": "NIFTY Midcap 150 Total Return Index",
+    "expense_ratio": "0.73",
+    "exit_load": "Exit load of 1% if redeemed within 1 year.",
+    "min_sip_investment": 100,
+    "min_investment_amount": 100,
+    "mini_additional_investment": 100,
+    "lock_in": {
+      "years": null,
+      "months": null,
+      "days": null
+    },
+    "stamp_duty": "0.005% (from July 1st, 2020)",
+    "description": "The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Mid-Cap companies.",
+    "fund_manager_details": [
+      {
+        "person_name": "Chirag Setalvad",
+        "date_from": "2012-12-31"
+      },
+      {
+        "person_name": "Bhagyesh Kagalkar",
+        "date_from": "2026-08-25"
+      },
+      {
+        "person_name": "Gopal Agrawal",
+        "date_from": "2026-08-31"
+      }
+    ],
+    "current_risk": "Very High"
+  }
+}

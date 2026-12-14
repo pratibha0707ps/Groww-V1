@@ -1,0 +1,23 @@
+# source_id: O8
+# url: https://files.hdfcfund.com/s3fs-public/Others/2026-07/Fund%20Facts%20-%20HDFC%20Mid-Cap%20Fund_July%2026.pdf
+# captured_at: 2026-12-14
+# captured_via: Fund Facts section of the PDF, extracted with a web-fetch tool (short quotes + close paraphrase). Returns, NAV, portfolio and performance data excluded.
+Title: Fund Facts - HDFC Mid Cap Fund (July 2026)
+
+About
+HDFC Mid Cap Fund (An open ended equity scheme predominantly investing in mid cap stocks).
+
+Fund Facts
+Category of Scheme: Mid Cap Fund
+Fund Manager: Chirag Setalvad (since June 25, 2007)
+Dedicated fund manager for overseas investments: Mr. Dhruv Muchhal (since June 22, 2023)
+Inception Date: June 25, 2007
+Benchmark: Nifty Midcap 150 Index (Total Returns Index)
+Plans / Options: Regular Plan, Direct Plan. Under each plan: Growth and Income Distribution cum Capital Withdrawal (IDCW) Option, with payout and reinvestment sub-options.
+
+Exit Load
+In respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched-out within 1 year from the date of allotment. No exit load applies after one year.
+Switches between plans or options within the scheme carry no exit load. Bonus units and IDCW reinvestment units are exempt. Systematic transactions (SIP, STP and similar) follow the exit load in effect on the registration date.
+
+Product Suitability
+This product is suitable for investors who are seeking: to generate long term capital appreciation/income; investment predominantly in Mid-cap companies.

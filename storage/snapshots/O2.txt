@@ -1,0 +1,56 @@
+# source_id: O2
+# url: https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct
+# captured_at: 2026-12-14
+# captured_via: Chrome page text, lightly condensed (lists joined, repeated FAQ boilerplate shortened). NAV, returns and performance figures omitted at capture.
+Title: HDFC Flexi Cap Fund – Direct Plan | HDFC Mutual Fund
+
+About HDFC Flexi Cap Fund
+An open ended dynamic equity scheme investing across large cap, mid cap & small cap stocks.
+Flexi Cap Funds offer fund managers complete flexibility to allocate assets across large, mid, and small-cap stocks, based on market conditions.
+HDFC Flexi Cap Fund is an open-ended equity mutual fund scheme that invests across large-cap, mid-cap, and small-cap companies.
+
+Key facts
+Inception Date: 01/01/2013
+Riskometer: Very High
+Min SIP: ₹ 100
+Ideal for: Wealth Creation, 3 Years and above
+Entry Load: NA
+TER: 0.74
+Lock in: NA
+Benchmark: NIFTY 500 Total Returns Index
+
+Fund Managers
+Mr. Amit B Ganatra - Senior Fund Manager - Equities
+Mr. Dhruv Muchhal - Equity Analyst and Fund Manager for Overseas Investments
+
+Downloads
+SID - HDFC Flexi Cap Fund dated November 25, 2026
+KIM - HDFC Flexi Cap Fund dated November 25, 2026
+Fund Facts - HDFC Flexi Cap Fund
+Presentation - HDFC Flexi Cap Fund
+Leaflet - HDFC Flexi Cap Fund
+
+Exit Load
+In respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched-out within 1 year from the date of allotment.
+No Exit Load is payable if Units are redeemed / switched-out after 1 year from the date of allotment.
+
+Product Suitability
+This product is suitable for investors who are seeking: to generate long-term capital appreciation / income; investment predominantly in equity & equity related instruments. Investors should consult their financial advisers if in doubt about whether the product is suitable for them.
+
+How does a Flexi Cap Fund work?
+A flexi cap fund dynamically allocates investments across different market capitalizations based on market conditions, valuations, and growth opportunities.
+
+How is Flexi Cap different from Multi Cap funds?
+Flexi Cap funds have complete flexibility in allocation across market caps, whereas Multi Cap funds follow SEBI-defined minimum allocation rules for each market segment.
+
+Can I invest through SIP in HDFC Flexi Cap Fund?
+Yes, investors can start a SIP to invest regularly.
+
+What is the minimum SIP amount in HDFC Flexi Cap Fund?
+The minimum SIP amount for HDFC Flexi Cap Fund is ₹100 (or as specified by the scheme). You can refer website or the scheme information document for the latest investment requirements.
+
+What benchmark does HDFC Flexi Cap Fund use?
+HDFC Flexi Cap Fund is benchmarked against NIFTY 500 Total Returns Index (TRI), which represents a broad range of companies across different market capitalisations.
+
+How to start investing
+Complete your KYC (keep PAN, Aadhaar and bank details ready). Visit the HDFC Mutual Fund website / app, go to the fund page and click Invest Now. Choose SIP (a fixed amount monthly) or Lump Sum (one time). Select Direct or Regular Plan and Growth or IDCW option. Enter amount and payment details, then confirm.

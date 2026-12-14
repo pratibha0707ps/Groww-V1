@@ -1,0 +1,20 @@
+# source_id: O6
+# url: https://files.hdfcfund.com/s3fs-public/Others/2026-07/Fund%20Facts%20-%20HDFC%20Flexi%20Cap%20Fund_July%2026.pdf
+# captured_at: 2026-12-14
+# captured_via: Fund Facts section of the PDF, extracted with a web-fetch tool (short quotes + close paraphrase). Returns, NAV, portfolio and performance data excluded.
+Title: Fund Facts - HDFC Flexi Cap Fund (July 2026)
+
+About
+HDFC Flexi Cap Fund (An open ended dynamic equity scheme investing across large cap, mid cap, small cap stocks).
+
+Fund Facts
+Category of Scheme: Flexi Cap Fund
+Fund Manager: Mr. Amit Ganatra (since February 01, 2026)
+Dedicated fund manager for overseas investments: Mr. Dhruv Muchhal (since June 22, 2023)
+Inception Date: January 1, 1995
+Benchmark: NIFTY 500 Index (Total Returns Index)
+Plans / Options: Regular Plan and Direct Plan. Each has a Growth option and an Income Distribution cum Capital Withdrawal (IDCW) option with Payout and Reinvestment sub-options.
+
+Exit Load
+An exit load of 1.00% applies if units are redeemed or switched out within 1 year from the date of allotment. No exit load applies after 1 year.
+No exit load applies to switches between plans or options within the scheme, or to bonus units and units allotted on IDCW reinvestment. For SIP, STP and similar systematic transactions, the exit load prevailing on the date of registration applies.

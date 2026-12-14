@@ -1,0 +1,12 @@
+# source_id: O14
+# url: https://investor.sebi.gov.in/about.html
+# captured_at: 2026-12-14
+# captured_via: Chrome page text.
+Title: About the SEBI Investor Website | SEBI
+
+SEBI Investor Website
+The SEBI Investor Website is aimed to help an individual take control of money so that it can lead to better outcomes in his/her investment journey. The website offers guidance to individuals to manage their money well and make sound financial decisions on their own.
+SEBI believes that financial awareness topics, tools, and calculators can help people of all ages, backgrounds, and incomes to be in control of their financial decisions. Through the SEBI Investor website, SEBI promotes confident and informed participation by investors in the securities market.
+
+Investor awareness programs
+Apart from resources published on the SEBI Investor Website, SEBI, in association with Stock Exchanges, Depositories, and other stakeholders such as the Association of Mutual Funds in India (AMFI), conducts investor awareness programs across India for the public. These programs cover money management, personal finance, and securities market investment, and help participants understand their own financial needs and make informed financial decisions.

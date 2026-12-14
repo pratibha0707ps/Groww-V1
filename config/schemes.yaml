@@ -1,0 +1,77 @@
+# The 4 in-scope schemes (PRD §4.1).
+# aliases: lower-case names, short forms, common typos and OLD scheme names.
+# The fuzzy resolver (Phase 5) also handles spacing/case/typos, so aliases only
+# need the distinct ways people refer to each fund.
+
+# Link used when refusing advice questions (FR6)
+education_link: O14
+
+schemes:
+- key: hdfc_large_cap
+  display_name: HDFC Large Cap Fund
+  aliases:
+    - hdfc large cap fund
+    - hdfc large cap
+    - hdfc largecap
+    - large cap
+    - largecap
+    - large cap fund
+    - hdfc top 100
+    - hdfc top 100 fund
+    - top 100
+    - top100
+  official_page: O1
+  factsheet: O5
+  groww_page: G2
+
+- key: hdfc_flexi_cap
+  display_name: HDFC Flexi Cap Fund
+  aliases:
+    - hdfc flexi cap fund
+    - hdfc flexi cap
+    - hdfc flexicap
+    - flexi cap
+    - flexicap
+    - flexi cap fund
+    - flexy cap
+    - flexi
+    - hdfc equity fund        # old name (still in the Groww URL)
+    - hdfc equity
+  official_page: O2
+  factsheet: O6
+  groww_page: G3
+
+- key: hdfc_elss
+  display_name: HDFC ELSS Tax Saver Fund
+  aliases:
+    - hdfc elss tax saver fund
+    - hdfc elss tax saver
+    - hdfc elss
+    - elss
+    - elss fund
+    - elss tax saver
+    - tax saver
+    - taxsaver
+    - tax saver fund
+    - hdfc tax saver
+    - hdfc taxsaver           # old name
+    - tax saving fund
+  official_page: O3
+  factsheet: O7
+  groww_page: G4
+
+- key: hdfc_mid_cap
+  display_name: HDFC Mid Cap Fund
+  aliases:
+    - hdfc mid cap fund
+    - hdfc mid cap
+    - hdfc midcap
+    - mid cap
+    - midcap
+    - mid cap fund
+    - hdfc mid cap opportunities      # old name (renamed June 27, 2025)
+    - hdfc mid-cap opportunities fund
+    - mid cap opportunities
+  official_page: O4
+  factsheet: O8
+  groww_page: G5

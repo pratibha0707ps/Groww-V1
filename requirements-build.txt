@@ -1,0 +1,15 @@
+# Everything needed on your laptop: runtime + offline indexing + tests.
+-r requirements.txt
+
+# Phase 1 — Loading
+httpx>=0.27
+beautifulsoup4>=4.12
+lxml>=5.0
+pypdf>=4.0
+
+# Phase 3 — downloading the embedding model once
+huggingface_hub>=0.24
+
+# Local server + tests
+uvicorn>=0.30
+pytest>=8.0
